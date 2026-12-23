@@ -366,7 +366,7 @@ LEGS = [
     # reversed (convert_cvbench.py --order O2). The two TAGs share
     # dataset/backend/method, so the budget labels keep the registry keys apart.
     # Batched before call_seed existed: every call ran under pass 1's seed, so
-    # passes are coupled across questions and option orders (CLAUDE.md); the
+    # passes are coupled across questions and option orders; the
     # decode stamp carries no `rng`, and latency_s is the call's wall clock.
     # _q38nt2 = the no-thinking control rerun at f4ba98d with 6c377c0's per-call
     # seeds (a fresh TAG, so every call held all 4 passes of its questions): rows

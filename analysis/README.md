@@ -1,6 +1,6 @@
 # `analysis/`
 
-Flat by convention (see `CLAUDE.md`): scripts, curated inputs, and gitignored outputs
+Flat on purpose: scripts, curated inputs, and gitignored outputs
 share this directory with no subdirectories. This file says which is which. Every
 script runs from the repo root as `python3 analysis/<name>.py`.
 
@@ -163,7 +163,7 @@ for k, v in sorted(c.items()): print(k, v)
 superseded pools the registry never picked up — the test for "was this subset ever
 run" is always the results tree, never the registry. A subset's **filename** is a
 result-file key (`run_bench.sbatch` builds `bench_<basename>_<env><tag>`), so never
-rename one — see `CLAUDE.md`.
+rename one.
 
 ## 3. Sibling imports
 

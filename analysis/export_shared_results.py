@@ -10,7 +10,7 @@ a GPU or the raw shards.
 
 What goes in, and what does not:
   * media_ok legs only. The pre-remux MEVA legs decoded the first seconds of
-    every clip (see CLAUDE.md) and are listed in the README as excluded.
+    every clip and are listed in the README as excluded.
   * incomplete legs stay in, flagged `complete: false` in registry.json and
     summary.csv — dropping a file group would drop its complete siblings.
   * rescored shards are preferred, raw shards are the fallback, exactly as

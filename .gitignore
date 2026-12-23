@@ -62,9 +62,9 @@ __pycache__/
 # review — all on-disk only. The repo ships code; the write-ups live outside it.
 /docs/
 
-# Personal task lists / prompt scratchpads carrying unpublished numbers
-/CLAUDE_TASKS.md
-/Claude CLI Prompts*.md
+# Personal notes in the repo root stay on disk
+/*.md
+!/README.md
 # staged, not-yet-run launch plans; kept on disk at the repo root because analysis/export_question_records.py cites the path
 /scratchpad/
 
